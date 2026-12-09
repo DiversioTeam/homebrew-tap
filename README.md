@@ -1,5 +1,8 @@
 # homebrew-tap
 
+> For agent-oriented rules and release-source boundaries, see
+> [AGENTS.md](./AGENTS.md).
+
 Homebrew tap for Diversio command-line tools.
 
 ## Install the tap
