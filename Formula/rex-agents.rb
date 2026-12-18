@@ -1,9 +1,9 @@
 class RexAgents < Formula
   desc "Cross-harness peer discovery, messaging, spawning, and fan-out for AI coding agents in Rex"
   homepage "https://github.com/DiversioTeam/rex-agents"
-  url "https://github.com/DiversioTeam/rex-agents/releases/download/v0.3.0/rex-agents_0.3.0.tar.gz"
-  version "0.3.0"
-  sha256 "f1c66632b3ddb19c4045d181fb26d4c143b74d030b271add1d356cffcf8f9079"
+  url "https://github.com/DiversioTeam/rex-agents/releases/download/v0.3.1/rex-agents_0.3.1.tar.gz"
+  version "0.3.1"
+  sha256 "df2823b4fdc23075fadea2ff67e3df05676f69652dbcd1a1b962eadf4f0c3d0d"
   license "MIT"
 
   # Intentionally omits `depends_on "node"` so Homebrew does not link a competing
