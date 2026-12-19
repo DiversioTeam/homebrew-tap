@@ -1,8 +1,8 @@
 class RexAgents < Formula
   desc "Discover, message, and launch coding agents in Rex"
   homepage "https://github.com/DiversioTeam/rex-agents"
-  url "https://github.com/DiversioTeam/rex-agents/releases/download/v0.4.0/rex-agents_0.4.0.tar.gz"
-  sha256 "5879dabd5ca60b861718172aa4e48eea8a74b0537589dbb1bb5f45f90e2d755a"
+  url "https://github.com/DiversioTeam/rex-agents/releases/download/v0.5.0/rex-agents_0.5.0.tar.gz"
+  sha256 "7facdd2aa4bf7fc04e2c0188e3ec78dd6b48451341bb5e9908ff2d16dd28f9f5"
   license "MIT"
 
   # Intentionally omits `depends_on "node"` so Homebrew does not link a competing
