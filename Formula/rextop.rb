@@ -1,26 +1,26 @@
 class Rextop < Formula
   desc "See what your coding agents left behind in memory, and what you can let go"
   homepage "https://github.com/DiversioTeam/rextop"
-  version "0.3.0"
+  version "0.4.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/DiversioTeam/rextop/releases/download/v0.3.0/rextop-v0.3.0-aarch64-apple-darwin.tar.gz"
-      sha256 "3c933ec9c5b4698d2df886ab9e89f736b76584fb07741c9ec11615f0f6448f71"
+      url "https://github.com/DiversioTeam/rextop/releases/download/v0.4.0/rextop-v0.4.0-aarch64-apple-darwin.tar.gz"
+      sha256 "62989e51bbd116b247e6a512b0d7c940cb15d4e669044c072ec09e5710f64ede"
     else
-      url "https://github.com/DiversioTeam/rextop/releases/download/v0.3.0/rextop-v0.3.0-x86_64-apple-darwin.tar.gz"
-      sha256 "c83b4f0e02d66108faed06fc21b5a3dc35f83b38550c6a9724c68740a39af745"
+      url "https://github.com/DiversioTeam/rextop/releases/download/v0.4.0/rextop-v0.4.0-x86_64-apple-darwin.tar.gz"
+      sha256 "65660eb07a1e6b40f6587e99b05db2799dcef70fe12ab7573150c91000fd7e15"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/DiversioTeam/rextop/releases/download/v0.3.0/rextop-v0.3.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "b42ef97feaba812b02494325dc8c2cf664af2dd3575f511823d7ba6a4a66e70a"
+      url "https://github.com/DiversioTeam/rextop/releases/download/v0.4.0/rextop-v0.4.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "f4e4c72144a450cd7ae38b72fa8d1b79bab73fc1c29e444fd0ae8699a62e5269"
     else
-      url "https://github.com/DiversioTeam/rextop/releases/download/v0.3.0/rextop-v0.3.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "4aaefc23b80d546de7d982aa07293ea13fbc4dfd21a2ecba34ada1b2d1d2e572"
+      url "https://github.com/DiversioTeam/rextop/releases/download/v0.4.0/rextop-v0.4.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "167b78e88cd049afee752b7dc10a7bf7bb7c3a1615f5f5d2969868dfdc12f54a"
     end
   end
 
