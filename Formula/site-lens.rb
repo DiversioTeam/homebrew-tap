@@ -1,26 +1,26 @@
 class SiteLens < Formula
   desc "Local-first SEO, accessibility, technical hygiene, and AI/GEO site intelligence CLI"
   homepage "https://github.com/DiversioTeam/site-lens"
-  version "0.3.0"
+  version "0.4.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/DiversioTeam/site-lens/releases/download/v0.3.0/site-lens_0.3.0_darwin_arm64.tar.gz"
-      sha256 "4110c5299253b16740b55bd2753d4ed7e8ee7a717d83bf4af48744082d3359b8"
+      url "https://github.com/DiversioTeam/site-lens/releases/download/v0.4.0/site-lens_0.4.0_darwin_arm64.tar.gz"
+      sha256 "d610fe8f72c0d45da0e0ce6be9c4a0193f1db2b847cb2db5b6c5a9ed7051b905"
     else
-      url "https://github.com/DiversioTeam/site-lens/releases/download/v0.3.0/site-lens_0.3.0_darwin_amd64.tar.gz"
-      sha256 "6f9e1d2ab85a04f5be476c9afcd17668908ecaefbb7c4e743eda07bc1a225e5a"
+      url "https://github.com/DiversioTeam/site-lens/releases/download/v0.4.0/site-lens_0.4.0_darwin_amd64.tar.gz"
+      sha256 "9e143e64b34bf2483f0b921b4c87c1bb4846f96ffc2ef909924357b8fbbe9432"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/DiversioTeam/site-lens/releases/download/v0.3.0/site-lens_0.3.0_linux_arm64.tar.gz"
-      sha256 "00ba572d667a47dab9320427ea847a6e70d1b1a304b7b6eafae4d572fe1a4ee9"
+      url "https://github.com/DiversioTeam/site-lens/releases/download/v0.4.0/site-lens_0.4.0_linux_arm64.tar.gz"
+      sha256 "eec0fcfe3b240cd0dffc75d0fb1c5c200cf7a68409fe29409c174964b8948fb7"
     else
-      url "https://github.com/DiversioTeam/site-lens/releases/download/v0.3.0/site-lens_0.3.0_linux_amd64.tar.gz"
-      sha256 "a672c4f433b6b7bf26a6b09729775b7f72a39e5d5d518e078d6accb8babeff35"
+      url "https://github.com/DiversioTeam/site-lens/releases/download/v0.4.0/site-lens_0.4.0_linux_amd64.tar.gz"
+      sha256 "31f55978d0b33e870bad81c8b4493c85236c6cdefb5bc7df45cf0dd59b1feeec"
     end
   end
 
